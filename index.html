@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h1>💸 Expense Tracker</h1>
+  <p class="subtitle">Track your spending, simply.</p>
+
+  <div class="summary">
+    <div class="stats">
+      <div class="stat"><small>Budget</small><div class="num">₹<span id="budgetShown">0</span></div></div>
+      <div class="stat"><small>Spent</small><div class="num">₹<span id="total">0</span></div></div>
+      <div class="stat"><small id="remainLabel">Savings left</small><div class="num">₹<span id="remaining">0</span></div></div>
+    </div>
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="progress-text" id="progressText">Set a budget to get started.</div>
+  </div>
+
+  <div class="card">
+    <h3>Monthly budget</h3>
+    <div class="budget-row">
+      <input type="number" id="budgetInput" placeholder="Enter your budget (₹)">
+      <button id="budgetBtn">Set</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Add expense</h3>
+    <input type="text" id="title" placeholder="What did you spend on?">
+    <div class="row">
+      <input type="number" id="amount" placeholder="Amount (₹)">
+      <select id="category">
+        <option>Food</option>
+        <option>Transport</option>
+        <option>Shopping</option>
+        <option>Bills</option>
+        <option>Other</option>
+      </select>
+    </div>
+    <button id="addBtn">Add Expense</button>
+  </div>
+
+  <div class="card">
+    <h3>Spending by category</h3>
+    <div id="chart"></div>
+  </div>
+
+  <div class="card">
+    <h3>Expenses</h3>
+    <ul id="list"></ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
