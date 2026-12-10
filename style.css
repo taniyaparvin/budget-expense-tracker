@@ -1,0 +1,291 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 16px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #f5f3ff);
+  color: #1f2937;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  margin: 0 0 4px;
+  font-size: 30px;
+  color: #3730a3;
+}
+
+.subtitle {
+  text-align: center;
+  margin: 0 0 24px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.card {
+
+  background: #bce0ea;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 20px rgba(79, 70, 229, 0.10);
+}
+
+.card h3 {
+  margin: 0 0 14px;
+  font-size: 16px;
+  color: #374151;
+}
+
+/* Summary */
+.summary {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 24px rgba(79, 70, 229, 0.35);
+}
+
+.stats {
+  display: flex;
+  gap: 10px;
+}
+
+.stat {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 12px 8px;
+  text-align: center;
+}
+
+.stat small {
+  display: block;
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.stat .num {
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 2px;
+  word-break: break-all;
+}
+
+.progress-track {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 10px;
+  height: 12px;
+  margin: 16px 0 8px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0;
+  border-radius: 10px;
+  background: #67e8f9;
+  transition: width 0.4s, background 0.3s;
+}
+
+.progress-text {
+  font-size: 14px;
+  text-align: center;
+}
+
+.budget-row {
+  display: flex;
+  gap: 10px;
+}
+
+.budget-row input {
+  flex: 1;
+}
+
+#budgetBtn {
+  padding: 12px 18px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #fff;
+  background: #0891b2;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#budgetBtn:hover {
+  background: #0e7490;
+}
+
+/* Form */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 10px;
+  background: #f9fafb;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus,
+select:focus {
+  border-color: #4f46e5;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.row>* {
+  flex: 1;
+}
+
+#addBtn {
+  width: 100%;
+  margin-top: 14px;
+  padding: 13px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+  background: #4f46e5;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+#addBtn:hover {
+  background: #4338ca;
+}
+
+#addBtn:active {
+  transform: scale(0.98);
+}
+
+/* Chart */
+.bar-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+.bar-label {
+  width: 80px;
+  color: #4b5563;
+}
+
+.bar-track {
+  flex: 1;
+  background: #f3f4f6;
+  border-radius: 8px;
+  height: 16px;
+  overflow: hidden;
+}
+
+.bar {
+  height: 100%;
+  border-radius: 8px;
+  transition: width 0.4s;
+}
+
+.bar-value {
+  width: 80px;
+  text-align: right;
+  font-weight: 600;
+}
+
+/* List */
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.info {
+  flex: 1;
+  min-width: 0;
+}
+
+.info .name {
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.info .cat {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.price {
+  font-weight: 700;
+}
+
+.delete-btn {
+  border: none;
+  background: #fee2e2;
+  color: #dc2626;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s;
+}
+
+.delete-btn:hover {
+  background: #fecaca;
+}
+
+.empty {
+  text-align: center;
+  color: #9ca3af;
+  padding: 14px 0;
+  font-size: 14px;
+}
+
+@media (max-width: 420px) {
+  .row {
+    flex-direction: column;
+  }
+
+  .stat .num {
+    font-size: 16px;
+  }
+}
